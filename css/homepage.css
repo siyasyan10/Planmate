@@ -230,6 +230,7 @@ body.dark {
   color: #eee;
 }
 
+/* Navbar */
 body.dark .navbar {
   background: #19191c;
   box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
@@ -243,6 +244,17 @@ body.dark .nav-links a {
   color: #ccc;
 }
 
+body.dark .nav-links a::after {
+  background: #bbaaff;
+}
+
+/* Hero Text Fix */
+body.dark .left-section h1,
+body.dark .left-section p {
+  color: #f2f2f2; /* light text for dark mode */
+}
+
+/* Auth Box */
 body.dark .auth-box {
   background: #1d1d20;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
@@ -276,9 +288,15 @@ body.dark .google-btn {
   border: 1px solid #444;
 }
 
+/* Footer */
 body.dark footer {
   background: #1a1a1d;
   color: #bbb;
+}
+
+/* Image subtle effect (optional for visual balance) */
+body.dark .hero-img {
+  filter: brightness(0.85) contrast(1.05);
 }
 
 /* GOOGLE POPUP */
